@@ -1,0 +1,10 @@
+circuit1  - Multiplexer (2:1)
+circuit2  - Multiplexer (2:1) without process - better for combinational-only logic
+circuit3  - Decoder (2:4)
+circuit4  - Encoder (4:2)
+circuit5  - Decoder (2:4) without process
+circuit6  - Encoder (4:2) without process
+circuit7  - Up Counter
+circuit8  - Comparator without process
+circuit9  - Register
+circuit10 - comparator with process
